@@ -1,0 +1,56 @@
+project: Nano
+version: "2.0"
+seed: 42
+
+paths:
+  input_dir: datasets/audited
+  input_report: datasets/reports/corpus_audit.json
+  output_dir: datasets/verified
+  reports_dir: datasets/reports
+  index_dir: datasets/audit_index
+
+integrity:
+  verify_sha256: true
+  verify_file_sizes: true
+  verify_record_counts: true
+  verify_text_bytes: true
+  require_provenance: true
+  reject_duplicate_ids: true
+  reject_cross_split_duplicates: true
+
+processing:
+  workers: 1
+  hash_chunk_bytes: 1048576
+  sqlite_cache_mib: 32
+  commit_interval: 1000
+  minimum_free_disk_gib: 10
+
+near_duplicate:
+  enabled: true
+  algorithm: simhash64
+  shingle_size: 3
+  hash_bits: 64
+  maximum_hamming_distance: 3
+  minimum_jaccard_similarity: 0.85
+  minimum_words: 20
+  validation_first: true
+
+privacy:
+  enabled: true
+  scan_emails: true
+  scan_phone_numbers: true
+  scan_private_keys: true
+  scan_credentials: true
+  scan_identification_numbers: true
+  log_sensitive_values: false
+
+instruction:
+  validate_roles: true
+  validate_group_splits: true
+  reject_empty_messages: true
+  reject_reserved_tokens: true
+  validation_ratio: 0.05
+
+safety:
+  require_content_review: true
+  automated_filtering_only: false

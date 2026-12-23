@@ -1,0 +1,108 @@
+{
+    "project": "Nano",
+    "phase": "5.2.1",
+    "version": "1.0",
+    "tokenizer_sha256": "06ba0c67b5adcca59a97f1aef8efc4fb4027ae47911a9ca95d67010bec07db31",
+    "input_report_sha256": "b58ee255d5b70662b4c816a1912a39c98ecaa2bec6811e3ed32f429e701bca62",
+    "files": {
+        "english_val.jsonl": {
+            "documents": 832,
+            "text_bytes": 3969341,
+            "same_split_duplicates": 0,
+            "cross_split_duplicates": 0,
+            "missing_license": 0
+        },
+        "mathematics_val.jsonl": {
+            "documents": 133,
+            "text_bytes": 819666,
+            "same_split_duplicates": 0,
+            "cross_split_duplicates": 0,
+            "missing_license": 0
+        },
+        "native_telugu_val.jsonl": {
+            "documents": 2045,
+            "text_bytes": 5149468,
+            "same_split_duplicates": 0,
+            "cross_split_duplicates": 0,
+            "missing_license": 0
+        },
+        "programming_val.jsonl": {
+            "documents": 144,
+            "text_bytes": 1058438,
+            "same_split_duplicates": 0,
+            "cross_split_duplicates": 0,
+            "missing_license": 0
+        },
+        "english_train.jsonl": {
+            "documents": 85123,
+            "text_bytes": 398139859,
+            "same_split_duplicates": 0,
+            "cross_split_duplicates": 0,
+            "missing_license": 0
+        },
+        "mathematics_train.jsonl": {
+            "documents": 14767,
+            "text_bytes": 98381981,
+            "same_split_duplicates": 0,
+            "cross_split_duplicates": 0,
+            "missing_license": 0
+        },
+        "native_mixed_train.jsonl": {
+            "documents": 97223,
+            "text_bytes": 481778208,
+            "same_split_duplicates": 0,
+            "cross_split_duplicates": 0,
+            "missing_license": 0
+        },
+        "native_telugu_train.jsonl": {
+            "documents": 205545,
+            "text_bytes": 518559255,
+            "same_split_duplicates": 0,
+            "cross_split_duplicates": 0,
+            "missing_license": 0
+        },
+        "programming_train.jsonl": {
+            "documents": 11863,
+            "text_bytes": 103720268,
+            "same_split_duplicates": 0,
+            "cross_split_duplicates": 0,
+            "missing_license": 0
+        },
+        "tinglish_train.jsonl": {
+            "documents": 109270,
+            "text_bytes": 186118090,
+            "same_split_duplicates": 0,
+            "cross_split_duplicates": 0,
+            "missing_license": 0
+        }
+    },
+    "totals": {
+        "documents": 526945,
+        "text_bytes": 1797694574,
+        "same_split_duplicates": 0,
+        "cross_split_duplicates": 0,
+        "missing_license": 0
+    },
+    "unique_documents": 526945,
+    "checks": {
+        "tokenizer_verified": true,
+        "file_hashes_verified": true,
+        "file_sizes_verified": true,
+        "file_list_verified": true,
+        "record_schema_verified": true,
+        "document_count_matches": true,
+        "text_bytes_match": true,
+        "no_same_split_duplicate_ids": true,
+        "no_cross_split_duplicate_ids": true,
+        "unique_document_count_matches": true
+    },
+    "all_checks_passed": true,
+    "elapsed_seconds": 38.74,
+    "limitations": [
+        "Duplicate checks compare stored document IDs.",
+        "No semantic near-duplicate detection yet.",
+        "License metadata is not independently verified.",
+        "No comprehensive privacy or safety review yet.",
+        "No instruction dataset audit yet."
+    ]
+}
