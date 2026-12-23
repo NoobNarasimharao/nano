@@ -1,16 +1,33 @@
-nano/
-.venv/
+# Python environments
+/nano/
+/.venv/
+
+# Python cache
 __pycache__/
 .pytest_cache/
 *.pyc
+
+# Environment variables
 .env
-datasets/
-checkpoints/
-runs/
+
+# Datasets and training outputs
+/datasets/
+/checkpoints/
+/runs/
+
+# Generated files
 *.sqlite
+*.sqlite-wal
+*.sqlite-shm
 *.partial
 *.bin
 *.pt
 *.pth
-*.safetensors/mithi/
+*.safetensors
+
+# Local backups
+*.bak
+
+# External projects
+/mithi/
 /mithi-v2-flash/
