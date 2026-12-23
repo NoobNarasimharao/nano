@@ -12,4 +12,5 @@ runs/
 *.bin
 *.pt
 *.pth
-*.safetensors
+*.safetensors/mithi/
+/mithi-v2-flash/
