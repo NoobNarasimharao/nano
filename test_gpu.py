@@ -1,9 +1,11 @@
 import time
+from pathlib import Path
 
 import torch
 
 from model.config import NanoConfig
 from model.nanolm import NanoLM
+from tokenizer.bpe import NanoTokenizer
 
 
 def main():
@@ -13,34 +15,21 @@ def main():
     print("=" * 50)
 
     print("PyTorch:", torch.__version__)
-
     print("CUDA runtime:", torch.version.cuda)
-
-    print(
-        "CUDA available:",
-        torch.cuda.is_available()
-    )
+    print("CUDA available:", torch.cuda.is_available())
 
     if not torch.cuda.is_available():
-
-        raise RuntimeError(
-            "CUDA is unavailable."
-        )
+        raise RuntimeError("CUDA is unavailable.")
 
     device = torch.device("cuda")
 
-    properties = (
-        torch.cuda.get_device_properties(0)
-    )
+    properties = torch.cuda.get_device_properties(0)
 
     print("GPU:", properties.name)
 
     print(
         "VRAM:",
-        round(
-            properties.total_memory / 1024**3,
-            2
-        ),
+        round(properties.total_memory / 1024**3, 2),
         "GB"
     )
 
@@ -48,9 +37,45 @@ def main():
 
     print("BF16:", bf16)
 
-    config = NanoConfig.base(
-        vocab_size=32768
+    # Load the frozen Nano tokenizer
+    tokenizer_path = (
+        Path(__file__).resolve().parent
+        / "artifacts"
+        / "tokenizer"
+        / "tokenizer.json"
     )
+
+    if not tokenizer_path.exists():
+        raise FileNotFoundError(
+            f"Tokenizer not found: {tokenizer_path}"
+        )
+
+    tokenizer = NanoTokenizer.load(tokenizer_path)
+
+    vocab_size = tokenizer.vocab_size
+
+    print("Tokenizer vocabulary:", vocab_size)
+
+    # Verify frozen tokenizer
+    assert vocab_size == 40960, (
+        f"Expected 40960 tokens, found {vocab_size}"
+    )
+
+    # Verify default model configuration
+    default_config = NanoConfig.base()
+
+    assert default_config.vocab_size == vocab_size, (
+        "Model configuration and tokenizer mismatch. "
+        "Update model/config.py"
+    )
+
+    # Initialize model using tokenizer vocabulary
+    config = NanoConfig.base(
+        vocab_size=vocab_size
+    )
+
+    print("Model vocabulary:", config.vocab_size)
+    print("Tokenizer compatibility: PASSED")
 
     model = NanoLM(config).to(device)
 
@@ -69,6 +94,11 @@ def main():
     seq_len = 512
     steps = 20
     warmup = 3
+
+    print("Batch size:", batch_size)
+    print("Sequence length:", seq_len)
+    print("Benchmark steps:", steps)
+    print("Warmup steps:", warmup)
 
     tokens = torch.randint(
         0,
@@ -106,6 +136,11 @@ def main():
 
             _, loss = model(x, y)
 
+        if not torch.isfinite(loss).item():
+            raise RuntimeError(
+                f"Non-finite loss at step {step}"
+            )
+
         loss.backward()
 
         torch.nn.utils.clip_grad_norm_(
@@ -132,7 +167,29 @@ def main():
 
     speed = total_tokens / elapsed
 
-    print("\nBENCHMARK RESULTS")
+    print("\n" + "=" * 50)
+    print("BENCHMARK RESULTS")
+    print("=" * 50)
+
+    print(
+        "Vocabulary:",
+        f"{config.vocab_size:,}"
+    )
+
+    print(
+        "Parameters:",
+        f"{model.count_parameters():,}"
+    )
+
+    print(
+        "Total benchmark tokens:",
+        f"{total_tokens:,}"
+    )
+
+    print(
+        "Elapsed time:",
+        f"{elapsed:.3f} seconds"
+    )
 
     print(
         "Training throughput:",
@@ -170,6 +227,8 @@ def main():
         round(1_000_000_000 / speed / 3600, 2),
         "hours"
     )
+
+    print("\nGPU BENCHMARK PASSED")
 
 
 if __name__ == "__main__":

@@ -4,7 +4,7 @@ from dataclasses import dataclass, asdict
 @dataclass
 class NanoConfig:
 
-    vocab_size: int = 32768
+    vocab_size: int = 40960
     dim: int = 512
     n_layers: int = 8
     n_heads: int = 8
@@ -35,7 +35,7 @@ class NanoConfig:
         return asdict(self)
 
     @classmethod
-    def micro(cls, vocab_size=32768):
+    def micro(cls, vocab_size=40960):
 
         return cls(
             vocab_size=vocab_size,
@@ -48,7 +48,7 @@ class NanoConfig:
         )
 
     @classmethod
-    def base(cls, vocab_size=32768):
+    def base(cls, vocab_size=40960):
 
         return cls(
             vocab_size=vocab_size,
