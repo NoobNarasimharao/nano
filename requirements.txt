@@ -1,0 +1,10 @@
+numpy
+regex
+tqdm
+pyyaml
+pytest
+datasets
+pyarrow
+tensorboard
+psutil
+safetensors
