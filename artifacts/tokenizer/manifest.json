@@ -1,0 +1,27 @@
+{
+    "project": "Nano",
+    "manifest_version": "1.0",
+    "tokenizer_version": "3.0",
+    "algorithm": "custom_byte_bpe",
+    "tokenizer_path": "artifacts/tokenizer/tokenizer.json",
+    "candidate_path": "artifacts/tokenizer/tokenizer_v3.json",
+    "sha256": "06ba0c67b5adcca59a97f1aef8efc4fb4027ae47911a9ca95d67010bec07db31",
+    "vocab_size": 40960,
+    "learned_merges": 40697,
+    "special_tokens": {
+        "<|pad|>": 256,
+        "<|bos|>": 257,
+        "<|eos|>": 258,
+        "<|system|>": 259,
+        "<|user|>": 260,
+        "<|assistant|>": 261,
+        "<|end|>": 262
+    },
+    "minimum_token_id": 0,
+    "maximum_token_id": 40959,
+    "binary_dtype": "uint16",
+    "byte_order": "little",
+    "bytes_per_token": 2,
+    "model_compatibility": true,
+    "frozen": true
+}

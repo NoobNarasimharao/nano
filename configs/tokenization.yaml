@@ -1,0 +1,88 @@
+project: Nano
+version: "1.0"
+seed: 42
+
+tokenizer:
+  version: "3.0"
+  path: artifacts/tokenizer/tokenizer.json
+  manifest: artifacts/tokenizer/manifest.json
+  vocab_size: 40960
+
+  special_tokens:
+    pad: 256
+    bos: 257
+    eos: 258
+    system: 259
+    user: 260
+    assistant: 261
+    end: 262
+
+binary:
+  dtype: uint16
+  byte_order: little
+  bytes_per_token: 2
+  output_dir: datasets/tokens
+
+pretraining:
+  input_dir: datasets/audited
+  audit_report: datasets/reports/corpus_audit.json
+
+  add_bos: true
+  add_eos: true
+
+  sources:
+    english:
+      train: english_train.jsonl
+      validation: english_val.jsonl
+
+    native_telugu:
+      train: native_telugu_train.jsonl
+      validation: native_telugu_val.jsonl
+
+    tinglish:
+      train: tinglish_train.jsonl
+      validation: null
+
+    native_mixed:
+      train: native_mixed_train.jsonl
+      validation: null
+
+    programming:
+      train: programming_train.jsonl
+      validation: programming_val.jsonl
+
+    mathematics:
+      train: mathematics_train.jsonl
+      validation: mathematics_val.jsonl
+
+instruction:
+  input_dir: datasets/instruction
+  assistant_only_loss: true
+  ignore_index: -100
+  validation_ratio: 0.05
+
+  sources:
+    mathematics:
+      path: mathematics.jsonl
+      group_split: true
+
+    tinglish:
+      train: tinglish/train.jsonl
+      validation: tinglish/val.jsonl
+
+sequence:
+  context_length: 512
+  stride: 512
+  respect_document_boundaries: true
+
+processing:
+  workers: 4
+  batch_documents: 256
+  resume: true
+  verify_hashes: true
+
+integrity:
+  require_tokenizer_hash: true
+  require_corpus_hash: true
+  reject_invalid_token_ids: true
+  reject_cross_split_duplicates: true
