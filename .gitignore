@@ -1,0 +1,15 @@
+nano/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+datasets/
+checkpoints/
+runs/
+*.sqlite
+*.partial
+*.bin
+*.pt
+*.pth
+*.safetensors
