@@ -1,0 +1,12 @@
+{
+    "repository": "ai4bharat/Aksharantar",
+    "archive": "tel.zip",
+    "split": "train",
+    "scanned": 500002,
+    "accepted": 500000,
+    "rejected": 2,
+    "duplicates": 0,
+    "target_reached": true,
+    "size_mib": 145.51,
+    "output": "datasets\\tinglish\\lexicon\\aksharantar.jsonl"
+}

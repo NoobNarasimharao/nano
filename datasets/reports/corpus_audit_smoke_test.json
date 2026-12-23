@@ -1,0 +1,192 @@
+{
+    "quality_version": "1.0",
+    "test_mode": true,
+    "max_records_per_source": 1000,
+    "totals": {
+        "scanned": 10782,
+        "accepted": 10737,
+        "rejected": 45,
+        "duplicates": 0,
+        "cross_split_duplicates": 0,
+        "same_split_duplicates": 0,
+        "text_bytes": 46699446
+    },
+    "total_text_mib": 44.536,
+    "acceptance_rate": 99.583,
+    "sources": {
+        "english_val": {
+            "scanned": 833,
+            "accepted": 832,
+            "text_bytes": 3969341,
+            "rejected": 1,
+            "text_mib": 3.785,
+            "rejection_reasons": {
+                "invalid_unicode": 1
+            }
+        },
+        "telugu_val": {
+            "scanned": 665,
+            "accepted": 665,
+            "text_bytes": 3658928,
+            "text_mib": 3.489,
+            "rejection_reasons": {}
+        },
+        "telugu_indiccorp_val": {
+            "scanned": 1000,
+            "accepted": 999,
+            "text_bytes": 1048622,
+            "rejected": 1,
+            "text_mib": 1.0,
+            "rejection_reasons": {
+                "invalid_unicode": 1
+            }
+        },
+        "programming_val": {
+            "scanned": 144,
+            "accepted": 144,
+            "text_bytes": 1058438,
+            "text_mib": 1.009,
+            "rejection_reasons": {}
+        },
+        "mathematics_val": {
+            "scanned": 140,
+            "accepted": 133,
+            "text_bytes": 819666,
+            "rejected": 7,
+            "text_mib": 0.782,
+            "rejection_reasons": {
+                "invalid_unicode": 1,
+                "repetitive_text": 6
+            }
+        },
+        "english_train": {
+            "scanned": 1000,
+            "accepted": 999,
+            "text_bytes": 4678240,
+            "rejected": 1,
+            "text_mib": 4.462,
+            "rejection_reasons": {
+                "invalid_unicode": 1
+            }
+        },
+        "telugu_train": {
+            "scanned": 1000,
+            "accepted": 1000,
+            "text_bytes": 5373317,
+            "text_mib": 5.124,
+            "rejection_reasons": {}
+        },
+        "telugu_indiccorp_train": {
+            "scanned": 1000,
+            "accepted": 998,
+            "text_bytes": 1099434,
+            "rejected": 2,
+            "text_mib": 1.049,
+            "rejection_reasons": {
+                "invalid_unicode": 1,
+                "repetitive_text": 1
+            }
+        },
+        "programming_train": {
+            "scanned": 1000,
+            "accepted": 999,
+            "text_bytes": 8833201,
+            "rejected": 1,
+            "text_mib": 8.424,
+            "rejection_reasons": {
+                "invalid_unicode": 1
+            }
+        },
+        "mathematics_train": {
+            "scanned": 1000,
+            "accepted": 968,
+            "text_bytes": 6259314,
+            "rejected": 32,
+            "text_mib": 5.969,
+            "rejection_reasons": {
+                "repetitive_text": 31,
+                "invalid_unicode": 1
+            }
+        },
+        "synthetic_tinglish_train": {
+            "scanned": 1000,
+            "accepted": 1000,
+            "text_bytes": 2319075,
+            "text_mib": 2.212,
+            "rejection_reasons": {}
+        },
+        "indictalk_romanized_train": {
+            "scanned": 1000,
+            "accepted": 1000,
+            "text_bytes": 3016618,
+            "text_mib": 2.877,
+            "rejection_reasons": {}
+        },
+        "indictalk_native_mixed_train": {
+            "scanned": 1000,
+            "accepted": 1000,
+            "text_bytes": 4565252,
+            "text_mib": 4.354,
+            "rejection_reasons": {}
+        }
+    },
+    "manifest": {
+        "english_train.jsonl": {
+            "file_bytes": 5158265,
+            "file_mib": 4.919,
+            "sha256": "1d2b532c0af6be59365c05372d2709efa27e28f794254165e0d9412055d97fff"
+        },
+        "english_val.jsonl": {
+            "file_bytes": 4365056,
+            "file_mib": 4.163,
+            "sha256": "2b1d54dca5080f9a992d1bff857766939bed3051820552fe82209e8523815472"
+        },
+        "mathematics_train.jsonl": {
+            "file_bytes": 6847308,
+            "file_mib": 6.53,
+            "sha256": "e0681a562f6702b12f2dd365bce9590dd3923cc0979236e6df5c1b21d912a0d1"
+        },
+        "mathematics_val.jsonl": {
+            "file_bytes": 899635,
+            "file_mib": 0.858,
+            "sha256": "43df4ae06dc9a77183a02cb999e19110edaeb61700aac9555ed99102c84fab13"
+        },
+        "native_mixed_train.jsonl": {
+            "file_bytes": 5152483,
+            "file_mib": 4.914,
+            "sha256": "fdee4f6c76b97982f99e592b01cd02744dc99359fcf7575bd897a87eda98bde9"
+        },
+        "native_telugu_train.jsonl": {
+            "file_bytes": 7216845,
+            "file_mib": 6.883,
+            "sha256": "4f90b8e7a30f5f8ac8d7e66487d7d3e84f82f6f1af16e6275fe0070b1c3813bf"
+        },
+        "native_telugu_val.jsonl": {
+            "file_bytes": 5324584,
+            "file_mib": 5.078,
+            "sha256": "343ba780394a111b00939dcf7b4d83d59ee43e4fb0f5ec0d571f64338372d854"
+        },
+        "programming_train.jsonl": {
+            "file_bytes": 9649455,
+            "file_mib": 9.202,
+            "sha256": "8589e5ea30b5569a62b805f342c0e63bdd6feb506f530ca2dd5ec0766abf0804"
+        },
+        "programming_val.jsonl": {
+            "file_bytes": 1168452,
+            "file_mib": 1.114,
+            "sha256": "3d147e82856f4846245139493388f6db12eba6b48f35913ccfeb9c198730876b"
+        },
+        "tinglish_train.jsonl": {
+            "file_bytes": 6551334,
+            "file_mib": 6.248,
+            "sha256": "27c3aadf4aa9929a31039638117f40e0d53d52d405a06d0547df825956a1a981"
+        }
+    },
+    "limitations": [
+        "Normalized exact deduplication only",
+        "No semantic near-duplicate detection",
+        "IndicTalk restricted to training",
+        "Privacy filtering is heuristic",
+        "No comprehensive content safety audit"
+    ]
+}

@@ -1,0 +1,30 @@
+{
+    "seed": 42,
+    "generated": 1335,
+    "accepted": 1335,
+    "duplicates": 0,
+    "rejected": 0,
+    "splits": {
+        "val": 77,
+        "train": 1258
+    },
+    "categories": {
+        "mathematics": 800,
+        "academics": 84,
+        "language_switching": 10,
+        "slang": 84,
+        "programming": 168,
+        "everyday": 108,
+        "multi_turn": 33,
+        "uncertainty": 48
+    },
+    "sources": {
+        "nano_math_generator": 800,
+        "nano_curated": 535
+    },
+    "unique_groups": 902,
+    "group_overlap": 0,
+    "validation_ratio_target": 0.05,
+    "train_file_mib": 0.573,
+    "val_file_mib": 0.034
+}

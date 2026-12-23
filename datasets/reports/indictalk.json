@@ -1,0 +1,47 @@
+{
+    "repository": "LingoIITGN/IndicTalk",
+    "configuration": "telugu",
+    "license": "CC-BY-4.0",
+    "scanned": 147076,
+    "accepted": 139990,
+    "rejected": 7086,
+    "duplicates": 0,
+    "declared_scripts": {
+        "Native": 102069,
+        "Romanized": 45007
+    },
+    "personas": {
+        "colleagues": 25021,
+        "experts": 24940,
+        "family": 29634,
+        "friends": 31721,
+        "student_teacher": 28674
+    },
+    "categories": {
+        "romanized": {
+            "conversations": 42675,
+            "turns": 319194,
+            "average_turns": 7.48,
+            "text_mib": 130.32,
+            "file_mib": 287.56,
+            "output": "datasets\\tinglish\\conversations\\indictalk_romanized.jsonl"
+        },
+        "native_mixed": {
+            "conversations": 97315,
+            "turns": 733588,
+            "average_turns": 7.54,
+            "text_mib": 465.78,
+            "file_mib": 992.94,
+            "output": "datasets\\tinglish\\conversations\\indictalk_native_mixed.jsonl"
+        },
+        "native": {
+            "conversations": 0,
+            "turns": 0,
+            "average_turns": 0.0,
+            "text_mib": 0.0,
+            "file_mib": 0.0,
+            "output": "datasets\\tinglish\\conversations\\indictalk_native.jsonl"
+        }
+    },
+    "total_text_mib": 596.1
+}

@@ -1,0 +1,9 @@
+{
+    "source": "telugu",
+    "accepted": 68192,
+    "rejected": 94,
+    "duplicates": 0,
+    "text_bytes": 367002581,
+    "text_mb": 350.0,
+    "target_reached": true
+}

@@ -1,0 +1,9 @@
+{
+    "source": "telugu_indiccorp",
+    "accepted": 139782,
+    "rejected": 319017,
+    "duplicates": 2142,
+    "text_bytes": 157287778,
+    "text_mb": 150.0,
+    "target_reached": true
+}

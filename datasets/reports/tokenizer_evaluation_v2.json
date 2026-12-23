@@ -1,0 +1,339 @@
+{
+    "seed": 42,
+    "validation_samples_per_category": 10000,
+    "v1": {
+        "path": "artifacts\\tokenizer\\tokenizer_v1.json",
+        "sha256": "94455161c46ab7dd18305600951500a426ce6daf510d494f74782a5a8cf70e14",
+        "vocabulary_size": 32768
+    },
+    "v2": {
+        "path": "artifacts\\tokenizer\\tokenizer_v2.json",
+        "sha256": "62ba83982c948d2f5ad8bcc10c98b809f97bba78d089251255441db7bbb129f5",
+        "vocabulary_size": 32768
+    },
+    "total_evaluation_documents": 3250,
+    "tinglish_summary": {
+        "v1_tokens": 809,
+        "v2_tokens": 602,
+        "reduction_percent": 25.5871
+    },
+    "categories": {
+        "casual_tinglish": {
+            "v1": {
+                "documents": 30,
+                "total_tokens": 360,
+                "total_bytes": 656,
+                "total_characters": 656,
+                "bytes_per_token": 1.8222,
+                "characters_per_token": 1.8222,
+                "average_tokens_per_document": 12.0,
+                "p95_tokens_per_document": 15,
+                "encoding_seconds": 0.000601,
+                "tokens_per_second": 598802.4,
+                "roundtrip_failures": 0,
+                "roundtrip_accuracy": 100.0,
+                "invalid_token_ids": 0
+            },
+            "v2": {
+                "documents": 30,
+                "total_tokens": 254,
+                "total_bytes": 656,
+                "total_characters": 656,
+                "bytes_per_token": 2.5827,
+                "characters_per_token": 2.5827,
+                "average_tokens_per_document": 8.4667,
+                "p95_tokens_per_document": 11,
+                "encoding_seconds": 0.000601,
+                "tokens_per_second": 422558.64,
+                "roundtrip_failures": 0,
+                "roundtrip_accuracy": 100.0,
+                "invalid_token_ids": 0
+            },
+            "token_reduction_percent": 29.4444
+        },
+        "technical_tinglish": {
+            "v1": {
+                "documents": 20,
+                "total_tokens": 288,
+                "total_bytes": 717,
+                "total_characters": 717,
+                "bytes_per_token": 2.4896,
+                "characters_per_token": 2.4896,
+                "average_tokens_per_document": 14.4,
+                "p95_tokens_per_document": 19,
+                "encoding_seconds": 0.00068,
+                "tokens_per_second": 423529.41,
+                "roundtrip_failures": 0,
+                "roundtrip_accuracy": 100.0,
+                "invalid_token_ids": 0
+            },
+            "v2": {
+                "documents": 20,
+                "total_tokens": 229,
+                "total_bytes": 717,
+                "total_characters": 717,
+                "bytes_per_token": 3.131,
+                "characters_per_token": 3.131,
+                "average_tokens_per_document": 11.45,
+                "p95_tokens_per_document": 14,
+                "encoding_seconds": 0.000854,
+                "tokens_per_second": 268149.88,
+                "roundtrip_failures": 0,
+                "roundtrip_accuracy": 100.0,
+                "invalid_token_ids": 0
+            },
+            "token_reduction_percent": 20.4861
+        },
+        "spelling_variants": {
+            "v1": {
+                "documents": 20,
+                "total_tokens": 161,
+                "total_bytes": 302,
+                "total_characters": 302,
+                "bytes_per_token": 1.8758,
+                "characters_per_token": 1.8758,
+                "average_tokens_per_document": 8.05,
+                "p95_tokens_per_document": 12,
+                "encoding_seconds": 0.000288,
+                "tokens_per_second": 558833.72,
+                "roundtrip_failures": 0,
+                "roundtrip_accuracy": 100.0,
+                "invalid_token_ids": 0
+            },
+            "v2": {
+                "documents": 20,
+                "total_tokens": 119,
+                "total_bytes": 302,
+                "total_characters": 302,
+                "bytes_per_token": 2.5378,
+                "characters_per_token": 2.5378,
+                "average_tokens_per_document": 5.95,
+                "p95_tokens_per_document": 9,
+                "encoding_seconds": 0.000286,
+                "tokens_per_second": 416229.44,
+                "roundtrip_failures": 0,
+                "roundtrip_accuracy": 100.0,
+                "invalid_token_ids": 0
+            },
+            "token_reduction_percent": 26.087
+        },
+        "native_mixed": {
+            "v1": {
+                "documents": 10,
+                "total_tokens": 105,
+                "total_bytes": 545,
+                "total_characters": 333,
+                "bytes_per_token": 5.1905,
+                "characters_per_token": 3.1714,
+                "average_tokens_per_document": 10.5,
+                "p95_tokens_per_document": 12,
+                "encoding_seconds": 0.000507,
+                "tokens_per_second": 206937.33,
+                "roundtrip_failures": 0,
+                "roundtrip_accuracy": 100.0,
+                "invalid_token_ids": 0
+            },
+            "v2": {
+                "documents": 10,
+                "total_tokens": 104,
+                "total_bytes": 545,
+                "total_characters": 333,
+                "bytes_per_token": 5.2404,
+                "characters_per_token": 3.2019,
+                "average_tokens_per_document": 10.4,
+                "p95_tokens_per_document": 12,
+                "encoding_seconds": 0.000538,
+                "tokens_per_second": 193452.38,
+                "roundtrip_failures": 0,
+                "roundtrip_accuracy": 100.0,
+                "invalid_token_ids": 0
+            },
+            "token_reduction_percent": 0.9524
+        },
+        "unicode_and_formatting": {
+            "v1": {
+                "documents": 16,
+                "total_tokens": 116,
+                "total_bytes": 267,
+                "total_characters": 210,
+                "bytes_per_token": 2.3017,
+                "characters_per_token": 1.8103,
+                "average_tokens_per_document": 7.25,
+                "p95_tokens_per_document": 12,
+                "encoding_seconds": 0.000272,
+                "tokens_per_second": 427098.67,
+                "roundtrip_failures": 0,
+                "roundtrip_accuracy": 100.0,
+                "invalid_token_ids": 0
+            },
+            "v2": {
+                "documents": 16,
+                "total_tokens": 114,
+                "total_bytes": 267,
+                "total_characters": 210,
+                "bytes_per_token": 2.3421,
+                "characters_per_token": 1.8421,
+                "average_tokens_per_document": 7.125,
+                "p95_tokens_per_document": 13,
+                "encoding_seconds": 0.000257,
+                "tokens_per_second": 444098.18,
+                "roundtrip_failures": 0,
+                "roundtrip_accuracy": 100.0,
+                "invalid_token_ids": 0
+            },
+            "token_reduction_percent": 1.7241
+        },
+        "english": {
+            "v1": {
+                "documents": 832,
+                "total_tokens": 1530315,
+                "total_bytes": 3969341,
+                "total_characters": 3946203,
+                "bytes_per_token": 2.5938,
+                "characters_per_token": 2.5787,
+                "average_tokens_per_document": 1839.3209,
+                "p95_tokens_per_document": 5202,
+                "encoding_seconds": 1.227824,
+                "tokens_per_second": 1246363.79,
+                "roundtrip_failures": 0,
+                "roundtrip_accuracy": 100.0,
+                "invalid_token_ids": 0
+            },
+            "v2": {
+                "documents": 832,
+                "total_tokens": 1516582,
+                "total_bytes": 3969341,
+                "total_characters": 3946203,
+                "bytes_per_token": 2.6173,
+                "characters_per_token": 2.602,
+                "average_tokens_per_document": 1822.8149,
+                "p95_tokens_per_document": 5166,
+                "encoding_seconds": 1.890177,
+                "tokens_per_second": 802349.11,
+                "roundtrip_failures": 0,
+                "roundtrip_accuracy": 100.0,
+                "invalid_token_ids": 0
+            },
+            "token_reduction_percent": 0.8974
+        },
+        "native_telugu": {
+            "v1": {
+                "documents": 2045,
+                "total_tokens": 699654,
+                "total_bytes": 5149468,
+                "total_characters": 1930699,
+                "bytes_per_token": 7.36,
+                "characters_per_token": 2.7595,
+                "average_tokens_per_document": 342.1291,
+                "p95_tokens_per_document": 1140,
+                "encoding_seconds": 4.806429,
+                "tokens_per_second": 145566.28,
+                "roundtrip_failures": 0,
+                "roundtrip_accuracy": 100.0,
+                "invalid_token_ids": 0
+            },
+            "v2": {
+                "documents": 2045,
+                "total_tokens": 741136,
+                "total_bytes": 5149468,
+                "total_characters": 1930699,
+                "bytes_per_token": 6.9481,
+                "characters_per_token": 2.6051,
+                "average_tokens_per_document": 362.4137,
+                "p95_tokens_per_document": 1187,
+                "encoding_seconds": 4.702176,
+                "tokens_per_second": 157615.54,
+                "roundtrip_failures": 0,
+                "roundtrip_accuracy": 100.0,
+                "invalid_token_ids": 0
+            },
+            "token_reduction_percent": -5.9289
+        },
+        "programming": {
+            "v1": {
+                "documents": 144,
+                "total_tokens": 375606,
+                "total_bytes": 1058438,
+                "total_characters": 1058220,
+                "bytes_per_token": 2.8179,
+                "characters_per_token": 2.8174,
+                "average_tokens_per_document": 2608.375,
+                "p95_tokens_per_document": 9014,
+                "encoding_seconds": 0.407847,
+                "tokens_per_second": 920949.2,
+                "roundtrip_failures": 0,
+                "roundtrip_accuracy": 100.0,
+                "invalid_token_ids": 0
+            },
+            "v2": {
+                "documents": 144,
+                "total_tokens": 382067,
+                "total_bytes": 1058438,
+                "total_characters": 1058220,
+                "bytes_per_token": 2.7703,
+                "characters_per_token": 2.7697,
+                "average_tokens_per_document": 2653.2431,
+                "p95_tokens_per_document": 9005,
+                "encoding_seconds": 0.403965,
+                "tokens_per_second": 945792.8,
+                "roundtrip_failures": 0,
+                "roundtrip_accuracy": 100.0,
+                "invalid_token_ids": 0
+            },
+            "token_reduction_percent": -1.7202
+        },
+        "mathematics": {
+            "v1": {
+                "documents": 133,
+                "total_tokens": 340646,
+                "total_bytes": 819666,
+                "total_characters": 814185,
+                "bytes_per_token": 2.4062,
+                "characters_per_token": 2.3901,
+                "average_tokens_per_document": 2561.2481,
+                "p95_tokens_per_document": 7654,
+                "encoding_seconds": 0.41519,
+                "tokens_per_second": 820458.1,
+                "roundtrip_failures": 0,
+                "roundtrip_accuracy": 100.0,
+                "invalid_token_ids": 0
+            },
+            "v2": {
+                "documents": 133,
+                "total_tokens": 342807,
+                "total_bytes": 819666,
+                "total_characters": 814185,
+                "bytes_per_token": 2.391,
+                "characters_per_token": 2.3751,
+                "average_tokens_per_document": 2577.4962,
+                "p95_tokens_per_document": 7866,
+                "encoding_seconds": 0.396752,
+                "tokens_per_second": 864033.89,
+                "roundtrip_failures": 0,
+                "roundtrip_accuracy": 100.0,
+                "invalid_token_ids": 0
+            },
+            "token_reduction_percent": -0.6344
+        }
+    },
+    "acceptance_checks": {
+        "vocabulary_size": true,
+        "special_token_compatibility": true,
+        "all_roundtrips": true,
+        "all_token_ids_valid": true,
+        "tinglish_reduction_at_least_15_percent": true,
+        "english_degradation_at_most_5_percent": true,
+        "telugu_degradation_at_most_5_percent": false,
+        "programming_degradation_at_most_5_percent": true,
+        "mathematics_degradation_at_most_5_percent": true
+    },
+    "all_checks_passed": false,
+    "recommendation": "Review trade-offs before selection",
+    "limitations": [
+        "Tinglish benchmark is newly authored, not verified human conversation data",
+        "Benchmark phrases may overlap naturally with training documents",
+        "Corpus validation is exact-deduplicated but not fully semantic-deduplicated",
+        "Encoding timings are single-run measurements",
+        "Tokenizer efficiency does not measure language understanding"
+    ]
+}

@@ -1,0 +1,9 @@
+{
+    "source": "OpenMathInstruct-2",
+    "accepted": 30246,
+    "rejected": 0,
+    "duplicates": 0,
+    "size_mb": 50.0,
+    "target_reached": true,
+    "output": "datasets\\instruction\\mathematics.jsonl"
+}

@@ -1,0 +1,70 @@
+{
+    "version": "2.0",
+    "seed": 42,
+    "sampling_method": "deterministic_random_document_sampling",
+    "train_only": true,
+    "target_mib": 50,
+    "actual_mib": 49.9984,
+    "selected_documents": 17180,
+    "sha256": "d077fbbc6965a0e68b115cda668ed19a2b0bff2c40b5263986533f628714ff43",
+    "audit_quality_version": "1.0",
+    "sources": {
+        "english": {
+            "available_documents": 85123,
+            "selected_documents": 3366,
+            "target_mib": 15,
+            "selected_mib": 15.0,
+            "coverage_percent": 100.0
+        },
+        "telugu": {
+            "available_documents": 67502,
+            "selected_documents": 1183,
+            "target_mib": 6,
+            "selected_mib": 5.9997,
+            "coverage_percent": 99.9954
+        },
+        "telugu_indiccorp": {
+            "available_documents": 138043,
+            "selected_documents": 3782,
+            "target_mib": 4,
+            "selected_mib": 4.0,
+            "coverage_percent": 99.9996
+        },
+        "synthetic_tinglish": {
+            "available_documents": 66639,
+            "selected_documents": 4047,
+            "target_mib": 3,
+            "selected_mib": 3.0,
+            "coverage_percent": 99.9997
+        },
+        "indictalk_romanized": {
+            "available_documents": 42631,
+            "selected_documents": 2337,
+            "target_mib": 7,
+            "selected_mib": 6.9998,
+            "coverage_percent": 99.9971
+        },
+        "indictalk_native_mixed": {
+            "available_documents": 97223,
+            "selected_documents": 1067,
+            "target_mib": 5,
+            "selected_mib": 4.9997,
+            "coverage_percent": 99.9931
+        },
+        "programming": {
+            "available_documents": 11863,
+            "selected_documents": 602,
+            "target_mib": 5,
+            "selected_mib": 4.9993,
+            "coverage_percent": 99.9856
+        },
+        "mathematics": {
+            "available_documents": 14767,
+            "selected_documents": 796,
+            "target_mib": 5,
+            "selected_mib": 5.0,
+            "coverage_percent": 99.9998
+        }
+    },
+    "output": "datasets\\processed\\tokenizer_corpus_v2.txt"
+}

@@ -1,0 +1,20 @@
+{
+    "accepted": 66805,
+    "rejected": 0,
+    "duplicates": 1,
+    "text_mib": 50.0,
+    "target_reached": true,
+    "synthetic": true,
+    "seed": 42,
+    "sources": {
+        "telugu_train": {
+            "documents": 11262,
+            "text_mib": 25.0
+        },
+        "telugu_indiccorp_train": {
+            "documents": 55543,
+            "text_mib": 25.0
+        }
+    },
+    "output": "datasets\\tinglish\\synthetic\\tinglish_train.jsonl"
+}
