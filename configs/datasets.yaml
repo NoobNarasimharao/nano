@@ -1,0 +1,67 @@
+project: Nano
+seed: 42
+
+output_dir: datasets/corpus
+processed_dir: datasets/processed
+cache_dir: datasets/cache
+
+validation_ratio: 0.01
+
+min_chars: 100
+max_chars: 100000
+
+sources:
+
+  english:
+    repo: HuggingFaceFW/fineweb-edu
+    config: sample-10BT
+    split: train
+    field: text
+    language: en
+    category: general
+    license: ODC-BY
+    target_mb: 400
+
+  telugu:
+    repo: ai4bharat/sangraha
+    data_files: verified/tel/*.parquet
+    split: train
+    field: text
+    language: te
+    category: general
+    license: CC-BY-4.0
+    target_mb: 350
+
+  programming:
+    repo: codeparrot/codeparrot-clean
+    split: train
+    field: content
+    language: code
+    category: programming
+    target_mb: 100
+    allowed_licenses:
+      - mit
+      - apache-2.0
+      - bsd-2-clause
+      - bsd-3-clause
+      - isc
+
+  mathematics:
+    repo: open-web-math/open-web-math
+    split: train
+    field: text
+    language: en
+    category: mathematics
+    license: ODC-BY-1.0
+    target_mb: 100
+
+  telugu_indiccorp:
+    repo: ai4bharat/IndicCorpV2
+    config: indiccorp_v2
+    split: tel_Telu
+    field: text
+    encoding: utf-8
+    language: te
+    category: general
+    license: CC0-1.0
+    target_mb: 150
