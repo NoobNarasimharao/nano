@@ -1,0 +1,110 @@
+{
+    "target_vocabulary": 32768,
+    "actual_vocabulary": 32768,
+    "target_reached": true,
+    "learned_merges": 32505,
+    "corpus_limit_mib": null,
+    "training_seconds": 50.18,
+    "peak_process_ram_mib": 558.79,
+    "tokenizer_file_mib": 1.629,
+    "serialization_passed": true,
+    "all_roundtrips_passed": true,
+    "evaluation": {
+        "English": {
+            "tokens": 12,
+            "bytes": 23,
+            "bytes_per_token": 1.917,
+            "characters_per_token": 1.917,
+            "encoding_ms": 0.453,
+            "roundtrip_correct": true
+        },
+        "English Long": {
+            "tokens": 21,
+            "bytes": 79,
+            "bytes_per_token": 3.762,
+            "characters_per_token": 3.762,
+            "encoding_ms": 0.132,
+            "roundtrip_correct": true
+        },
+        "Telugu": {
+            "tokens": 11,
+            "bytes": 59,
+            "bytes_per_token": 5.364,
+            "characters_per_token": 2.091,
+            "encoding_ms": 0.086,
+            "roundtrip_correct": true
+        },
+        "Telugu Long": {
+            "tokens": 23,
+            "bytes": 167,
+            "bytes_per_token": 7.261,
+            "characters_per_token": 2.652,
+            "encoding_ms": 0.25,
+            "roundtrip_correct": true
+        },
+        "Mixed": {
+            "tokens": 7,
+            "bytes": 54,
+            "bytes_per_token": 7.714,
+            "characters_per_token": 3.429,
+            "encoding_ms": 0.106,
+            "roundtrip_correct": true
+        },
+        "Romanized Telugu": {
+            "tokens": 6,
+            "bytes": 16,
+            "bytes_per_token": 2.667,
+            "characters_per_token": 2.667,
+            "encoding_ms": 0.023,
+            "roundtrip_correct": true
+        },
+        "Programming": {
+            "tokens": 18,
+            "bytes": 31,
+            "bytes_per_token": 1.722,
+            "characters_per_token": 1.722,
+            "encoding_ms": 0.035,
+            "roundtrip_correct": true
+        },
+        "Mathematics": {
+            "tokens": 21,
+            "bytes": 26,
+            "bytes_per_token": 1.238,
+            "characters_per_token": 1.238,
+            "encoding_ms": 0.021,
+            "roundtrip_correct": true
+        },
+        "Unicode": {
+            "tokens": 15,
+            "bytes": 39,
+            "bytes_per_token": 2.6,
+            "characters_per_token": 1.2,
+            "encoding_ms": 0.04,
+            "roundtrip_correct": true
+        },
+        "Whitespace": {
+            "tokens": 7,
+            "bytes": 18,
+            "bytes_per_token": 2.571,
+            "characters_per_token": 2.571,
+            "encoding_ms": 0.014,
+            "roundtrip_correct": true
+        },
+        "Numbers": {
+            "tokens": 11,
+            "bytes": 21,
+            "bytes_per_token": 1.909,
+            "characters_per_token": 1.909,
+            "encoding_ms": 0.022,
+            "roundtrip_correct": true
+        },
+        "Symbols": {
+            "tokens": 21,
+            "bytes": 26,
+            "bytes_per_token": 1.238,
+            "characters_per_token": 1.238,
+            "encoding_ms": 0.031,
+            "roundtrip_correct": true
+        }
+    }
+}
