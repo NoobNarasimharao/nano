@@ -1,0 +1,197 @@
+{
+    "project": "Nano",
+    "phase": "5.2.5A",
+    "version": "1.0",
+    "mode": "analysis_only",
+    "full_corpus_audit": true,
+    "limit_per_file": null,
+    "source_manifest_sha256": "be541357fe004279efeefc2e95bce8a12d69340c4cb7dc0799188a3d0540bb5d",
+    "tokenizer_sha256": "06ba0c67b5adcca59a97f1aef8efc4fb4027ae47911a9ca95d67010bec07db31",
+    "totals": {
+        "documents": 525819,
+        "text_bytes": 1791342396,
+        "no_flags": 524456,
+        "flagged_documents": 1363,
+        "high_priority_documents": 102,
+        "review_documents": 1261
+    },
+    "flag_counts": {
+        "email": 1129,
+        "phone_context": 124,
+        "control_character": 100,
+        "indian_phone": 15,
+        "credential_assignment": 2
+    },
+    "split_totals": {
+        "val": {
+            "documents": 3154,
+            "text_bytes": 10996913,
+            "no_flags": 3140,
+            "flagged_documents": 14,
+            "high_priority_documents": 0,
+            "review_documents": 14
+        },
+        "train": {
+            "documents": 522665,
+            "text_bytes": 1780345483,
+            "no_flags": 521316,
+            "flagged_documents": 1349,
+            "high_priority_documents": 102,
+            "review_documents": 1247
+        }
+    },
+    "files": {
+        "english_val.jsonl": {
+            "split": "val",
+            "category": "english",
+            "documents": 832,
+            "text_bytes": 3969341,
+            "no_flags": 831,
+            "flagged_documents": 1,
+            "high_priority_documents": 0,
+            "review_documents": 1,
+            "flag_counts": {
+                "phone_context": 1
+            }
+        },
+        "mathematics_val.jsonl": {
+            "split": "val",
+            "category": "mathematics",
+            "documents": 133,
+            "text_bytes": 819666,
+            "no_flags": 133,
+            "flagged_documents": 0,
+            "high_priority_documents": 0,
+            "review_documents": 0,
+            "flag_counts": {}
+        },
+        "native_telugu_val.jsonl": {
+            "split": "val",
+            "category": "native_telugu",
+            "documents": 2045,
+            "text_bytes": 5149468,
+            "no_flags": 2045,
+            "flagged_documents": 0,
+            "high_priority_documents": 0,
+            "review_documents": 0,
+            "flag_counts": {}
+        },
+        "programming_val.jsonl": {
+            "split": "val",
+            "category": "programming",
+            "documents": 144,
+            "text_bytes": 1058438,
+            "no_flags": 131,
+            "flagged_documents": 13,
+            "high_priority_documents": 0,
+            "review_documents": 13,
+            "flag_counts": {
+                "email": 13
+            }
+        },
+        "english_train.jsonl": {
+            "split": "train",
+            "category": "english",
+            "documents": 85108,
+            "text_bytes": 398092762,
+            "no_flags": 85003,
+            "flagged_documents": 105,
+            "high_priority_documents": 0,
+            "review_documents": 105,
+            "flag_counts": {
+                "phone_context": 103,
+                "indian_phone": 2
+            }
+        },
+        "mathematics_train.jsonl": {
+            "split": "train",
+            "category": "mathematics",
+            "documents": 14767,
+            "text_bytes": 98381981,
+            "no_flags": 14731,
+            "flagged_documents": 36,
+            "high_priority_documents": 22,
+            "review_documents": 14,
+            "flag_counts": {
+                "control_character": 20,
+                "phone_context": 14,
+                "credential_assignment": 2
+            }
+        },
+        "native_mixed_train.jsonl": {
+            "split": "train",
+            "category": "native_mixed",
+            "documents": 97223,
+            "text_bytes": 481778208,
+            "no_flags": 97219,
+            "flagged_documents": 4,
+            "high_priority_documents": 1,
+            "review_documents": 3,
+            "flag_counts": {
+                "indian_phone": 3,
+                "control_character": 1
+            }
+        },
+        "native_telugu_train.jsonl": {
+            "split": "train",
+            "category": "native_telugu",
+            "documents": 205025,
+            "text_bytes": 518073775,
+            "no_flags": 204964,
+            "flagged_documents": 61,
+            "high_priority_documents": 48,
+            "review_documents": 13,
+            "flag_counts": {
+                "control_character": 48,
+                "indian_phone": 9,
+                "phone_context": 4
+            }
+        },
+        "programming_train.jsonl": {
+            "split": "train",
+            "category": "programming",
+            "documents": 11422,
+            "text_bytes": 97962311,
+            "no_flags": 10304,
+            "flagged_documents": 1118,
+            "high_priority_documents": 8,
+            "review_documents": 1110,
+            "flag_counts": {
+                "email": 1116,
+                "control_character": 8,
+                "phone_context": 1
+            }
+        },
+        "tinglish_train.jsonl": {
+            "split": "train",
+            "category": "tinglish",
+            "documents": 109120,
+            "text_bytes": 186056446,
+            "no_flags": 109095,
+            "flagged_documents": 25,
+            "high_priority_documents": 23,
+            "review_documents": 2,
+            "flag_counts": {
+                "control_character": 23,
+                "phone_context": 1,
+                "indian_phone": 1
+            }
+        }
+    },
+    "flags_sha256": "b981ef78fc198e7206dd8d55b8a35b968304080e02a4498d10d3d7684587dd14",
+    "sensitive_values_logged": false,
+    "documents_modified": 0,
+    "documents_removed": 0,
+    "checks": {
+        "source_hashes_verified": true,
+        "document_counts_verified": true,
+        "tokenizer_verified": true
+    },
+    "limitations": [
+        "Pattern matches are potential findings.",
+        "No independent PII classifier.",
+        "No comprehensive content safety classification.",
+        "Only training text was scanned, not all metadata."
+    ],
+    "completed": true
+}
