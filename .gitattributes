@@ -1,0 +1,16 @@
+# Source files
+*.py text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.sh text eol=lf
+
+# Preserve exact bytes of hash-sensitive files
+artifacts/tokenizer/*.json -text
+datasets/reports/*.json -text
+
+# Binary files
+*.bin binary
+*.pt binary
+*.pth binary
+*.sqlite binary
+*.safetensors binary

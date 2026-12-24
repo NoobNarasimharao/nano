@@ -3,7 +3,7 @@
     "phase": "5.2.1",
     "version": "1.0",
     "tokenizer_sha256": "06ba0c67b5adcca59a97f1aef8efc4fb4027ae47911a9ca95d67010bec07db31",
-    "input_report_sha256": "b58ee255d5b70662b4c816a1912a39c98ecaa2bec6811e3ed32f429e701bca62",
+    "input_report_sha256": "8c1327a40d81c48fd8ce5402d9e3845fa7659216ae4dd52b93c33258c45214ec",
     "files": {
         "english_val.jsonl": {
             "documents": 832,
@@ -97,7 +97,7 @@
         "unique_document_count_matches": true
     },
     "all_checks_passed": true,
-    "elapsed_seconds": 38.74,
+    "elapsed_seconds": 122.59,
     "limitations": [
         "Duplicate checks compare stored document IDs.",
         "No semantic near-duplicate detection yet.",
