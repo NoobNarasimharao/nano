@@ -1,0 +1,125 @@
+{
+    "project": "Nano",
+    "phase": "5.2.4B",
+    "version": "1.0",
+    "source": "datasets/audited",
+    "output": "datasets/deduplicated",
+    "minhash_report_sha256": "0292c110ad03cdde7e4ac69cd732bcade4438f13b04d0d628970d9689369e9a8",
+    "tokenizer_sha256": "06ba0c67b5adcca59a97f1aef8efc4fb4027ae47911a9ca95d67010bec07db31",
+    "input_documents": 526945,
+    "exact_audit_documents": 526945,
+    "exact_duplicate_groups": 0,
+    "exact_duplicate_group_members": 0,
+    "training_documents_quarantined": 1126,
+    "retained_documents": 525819,
+    "retained_text_bytes": 1791342396,
+    "quarantine_reasons": {
+        "near_duplicate_of_validation": 143,
+        "near_duplicate_of_retained_training": 983
+    },
+    "validation_documents_excluded": 0,
+    "checks": {
+        "source_hashes_verified": true,
+        "validation_bytes_preserved": true,
+        "detected_cross_split_pairs_resolved": true,
+        "high_similarity_training_pairs_resolved": true,
+        "exact_training_duplicates_resolved": true,
+        "quarantine_ids_verified": true,
+        "document_counts_verified": true
+    },
+    "files": {
+        "english_val.jsonl": {
+            "documents": 832,
+            "excluded_documents": 0,
+            "retained_documents": 832,
+            "retained_text_bytes": 3969341,
+            "excluded_text_bytes": 0,
+            "file_bytes": 4365056,
+            "sha256": "2b1d54dca5080f9a992d1bff857766939bed3051820552fe82209e8523815472"
+        },
+        "mathematics_val.jsonl": {
+            "documents": 133,
+            "excluded_documents": 0,
+            "retained_documents": 133,
+            "retained_text_bytes": 819666,
+            "excluded_text_bytes": 0,
+            "file_bytes": 899635,
+            "sha256": "43df4ae06dc9a77183a02cb999e19110edaeb61700aac9555ed99102c84fab13"
+        },
+        "native_telugu_val.jsonl": {
+            "documents": 2045,
+            "excluded_documents": 0,
+            "retained_documents": 2045,
+            "retained_text_bytes": 5149468,
+            "excluded_text_bytes": 0,
+            "file_bytes": 5908275,
+            "sha256": "a7b1a36fd3f868d2d58d4a53e3714d4deaea80ee6ff8290c7d4f9f64e40c12eb"
+        },
+        "programming_val.jsonl": {
+            "documents": 144,
+            "excluded_documents": 0,
+            "retained_documents": 144,
+            "retained_text_bytes": 1058438,
+            "excluded_text_bytes": 0,
+            "file_bytes": 1168452,
+            "sha256": "3d147e82856f4846245139493388f6db12eba6b48f35913ccfeb9c198730876b"
+        },
+        "english_train.jsonl": {
+            "documents": 85123,
+            "excluded_documents": 15,
+            "retained_documents": 85108,
+            "retained_text_bytes": 398092762,
+            "excluded_text_bytes": 47097,
+            "file_bytes": 438702739,
+            "sha256": "4d5025c56b7339b73430a82ee10d96eb8c8aeec5024e94f383391f38af30e084"
+        },
+        "mathematics_train.jsonl": {
+            "documents": 14767,
+            "excluded_documents": 0,
+            "retained_documents": 14767,
+            "retained_text_bytes": 98381981,
+            "excluded_text_bytes": 0,
+            "file_bytes": 107222184,
+            "sha256": "2560b48d98f78e032c50b4f887e8116cf3f229b64a446892d0600c6bc8377485"
+        },
+        "native_mixed_train.jsonl": {
+            "documents": 97223,
+            "excluded_documents": 0,
+            "retained_documents": 97223,
+            "retained_text_bytes": 481778208,
+            "excluded_text_bytes": 0,
+            "file_bytes": 538884439,
+            "sha256": "2537328ab717e30fea65b8d73962408cd504a46ccf09cd360abcfaf4918b98b6"
+        },
+        "native_telugu_train.jsonl": {
+            "documents": 205545,
+            "excluded_documents": 520,
+            "retained_documents": 205025,
+            "retained_text_bytes": 518073775,
+            "excluded_text_bytes": 485480,
+            "file_bytes": 594595588,
+            "sha256": "52cc83fa3425ffe05a9784dc9e1c5130546e6ebb78b58b12e290faf3755281f0"
+        },
+        "programming_train.jsonl": {
+            "documents": 11863,
+            "excluded_documents": 441,
+            "retained_documents": 11422,
+            "retained_text_bytes": 97962311,
+            "excluded_text_bytes": 5757957,
+            "file_bytes": 107217097,
+            "sha256": "c7d36e334a4c7a51b52766f3df2acc7457ee2c9affd6323cb48734a92b08572e"
+        },
+        "tinglish_train.jsonl": {
+            "documents": 109270,
+            "excluded_documents": 150,
+            "retained_documents": 109120,
+            "retained_text_bytes": 186056446,
+            "excluded_text_bytes": 61644,
+            "file_bytes": 253065618,
+            "sha256": "7977e940eaceded0074f61ed83d408bdf7326fa10dc788768514212d3c84b146"
+        }
+    },
+    "quarantine_manifest_sha256": "f792336599e87c1e4ef43f63cf2508dc39bc82f51d858c9b810783d772c23b30",
+    "original_documents_deleted": 0,
+    "completed": true
+}
