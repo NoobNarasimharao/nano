@@ -1,0 +1,111 @@
+{
+    "project": "Nano",
+    "phase": "5.2.2",
+    "algorithm": "custom_simhash64",
+    "workers": 1,
+    "sampling": "first_n_documents_per_training_file",
+    "documents_per_source": 5000,
+    "shingle_size": 3,
+    "minimum_words": 20,
+    "results": [
+        {
+            "file": "english_train.jsonl",
+            "documents": 5000,
+            "eligible": 5000,
+            "skipped": 0,
+            "words": 3906747,
+            "shingles": 3896747,
+            "text_bytes": 23709804,
+            "seconds": 83.9773,
+            "documents_per_second": 59.54,
+            "words_per_second": 46521.46,
+            "text_mib_per_second": 0.2693,
+            "sampled_peak_ram_mib": 31.67
+        },
+        {
+            "file": "mathematics_train.jsonl",
+            "documents": 5000,
+            "eligible": 4990,
+            "skipped": 10,
+            "words": 5584066,
+            "shingles": 5573918,
+            "text_bytes": 32837176,
+            "seconds": 110.5064,
+            "documents_per_second": 45.25,
+            "words_per_second": 50531.62,
+            "text_mib_per_second": 0.2834,
+            "sampled_peak_ram_mib": 31.88
+        },
+        {
+            "file": "native_mixed_train.jsonl",
+            "documents": 5000,
+            "eligible": 5000,
+            "skipped": 0,
+            "words": 2060038,
+            "shingles": 2050038,
+            "text_bytes": 22834762,
+            "seconds": 46.9844,
+            "documents_per_second": 106.42,
+            "words_per_second": 43845.18,
+            "text_mib_per_second": 0.4635,
+            "sampled_peak_ram_mib": 31.61
+        },
+        {
+            "file": "native_telugu_train.jsonl",
+            "documents": 5000,
+            "eligible": 5000,
+            "skipped": 0,
+            "words": 1263709,
+            "shingles": 1253709,
+            "text_bytes": 26726899,
+            "seconds": 30.3275,
+            "documents_per_second": 164.87,
+            "words_per_second": 41668.78,
+            "text_mib_per_second": 0.8405,
+            "sampled_peak_ram_mib": 31.61
+        },
+        {
+            "file": "programming_train.jsonl",
+            "documents": 5000,
+            "eligible": 5000,
+            "skipped": 0,
+            "words": 5478736,
+            "shingles": 5468736,
+            "text_bytes": 44740388,
+            "seconds": 96.2989,
+            "documents_per_second": 51.92,
+            "words_per_second": 56893.03,
+            "text_mib_per_second": 0.4431,
+            "sampled_peak_ram_mib": 31.61
+        },
+        {
+            "file": "tinglish_train.jsonl",
+            "documents": 5000,
+            "eligible": 5000,
+            "skipped": 0,
+            "words": 1263777,
+            "shingles": 1253777,
+            "text_bytes": 11518829,
+            "seconds": 31.0214,
+            "documents_per_second": 161.18,
+            "words_per_second": 40738.94,
+            "text_mib_per_second": 0.3541,
+            "sampled_peak_ram_mib": 31.61
+        }
+    ],
+    "totals": {
+        "documents": 30000,
+        "eligible": 29990,
+        "skipped": 10,
+        "seconds": 399.1159,
+        "documents_per_second": 75.17,
+        "estimated_full_corpus_hours": 1.947
+    },
+    "limitations": [
+        "Prefix sampling is not representative random sampling.",
+        "Memory measurements are sampled RSS.",
+        "Estimate excludes candidate indexing.",
+        "Estimate excludes Jaccard verification.",
+        "No corpus files are modified."
+    ]
+}
