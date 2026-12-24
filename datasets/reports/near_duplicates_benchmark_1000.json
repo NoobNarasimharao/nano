@@ -1,0 +1,114 @@
+{
+    "project": "Nano",
+    "phase": "5.2.3",
+    "version": "1.0",
+    "run_name": "benchmark_1000",
+    "test_mode": true,
+    "mode": "report_only",
+    "workers": 8,
+    "batch_size": 256,
+    "limit_per_file": 1000,
+    "settings": {
+        "enabled": true,
+        "algorithm": "simhash64",
+        "shingle_size": 3,
+        "hash_bits": 64,
+        "maximum_hamming_distance": 3,
+        "minimum_jaccard_similarity": 0.85,
+        "minimum_words": 20,
+        "validation_first": true
+    },
+    "input_hashes": {
+        "english_val.jsonl": "2b1d54dca5080f9a992d1bff857766939bed3051820552fe82209e8523815472",
+        "mathematics_val.jsonl": "43df4ae06dc9a77183a02cb999e19110edaeb61700aac9555ed99102c84fab13",
+        "native_telugu_val.jsonl": "a7b1a36fd3f868d2d58d4a53e3714d4deaea80ee6ff8290c7d4f9f64e40c12eb",
+        "programming_val.jsonl": "3d147e82856f4846245139493388f6db12eba6b48f35913ccfeb9c198730876b",
+        "english_train.jsonl": "5fd3dbd2b4b0c21a747d3cd854bb5459006837fdefb7bb3023d5836e217d5b45",
+        "mathematics_train.jsonl": "2560b48d98f78e032c50b4f887e8116cf3f229b64a446892d0600c6bc8377485",
+        "native_mixed_train.jsonl": "2537328ab717e30fea65b8d73962408cd504a46ccf09cd360abcfaf4918b98b6",
+        "native_telugu_train.jsonl": "965caf071661d6f512a559fe473a4e51c53cac1092c143e23a723577322afe55",
+        "programming_train.jsonl": "06e38adea636bbfcd353fd32a693facf6d2ef727a1e15e88bb50e45d27c0489d",
+        "tinglish_train.jsonl": "227c63e5d90eef1155431965e435b417f87866eca9bb71d696050b25b920c097"
+    },
+    "expected_documents": 8109,
+    "totals": {
+        "scanned": 8109,
+        "eligible": 8066,
+        "ineligible": 43,
+        "hamming_candidates": 4,
+        "jaccard_comparisons": 4,
+        "matches": 3,
+        "same_split_matches": 3,
+        "cross_split_matches": 0
+    },
+    "indexed_documents": 8066,
+    "stored_matches": 3,
+    "per_file": {
+        "english_val.jsonl": {
+            "scanned": 832,
+            "eligible": 832
+        },
+        "mathematics_val.jsonl": {
+            "scanned": 133,
+            "eligible": 133
+        },
+        "native_telugu_val.jsonl": {
+            "scanned": 1000,
+            "eligible": 960,
+            "ineligible": 40
+        },
+        "programming_val.jsonl": {
+            "scanned": 144,
+            "eligible": 144
+        },
+        "english_train.jsonl": {
+            "scanned": 1000,
+            "eligible": 1000
+        },
+        "mathematics_train.jsonl": {
+            "scanned": 1000,
+            "eligible": 997,
+            "ineligible": 3
+        },
+        "native_mixed_train.jsonl": {
+            "scanned": 1000,
+            "eligible": 1000
+        },
+        "native_telugu_train.jsonl": {
+            "scanned": 1000,
+            "eligible": 1000
+        },
+        "programming_train.jsonl": {
+            "scanned": 1000,
+            "eligible": 1000,
+            "matches": 3
+        },
+        "tinglish_train.jsonl": {
+            "scanned": 1000,
+            "eligible": 1000
+        }
+    },
+    "elapsed_seconds": 33.846,
+    "documents_per_second": 239.58,
+    "database_bytes": 2232320,
+    "matches_sha256": "4b3712dba6e43eb862e61a148eb234e447f1a9dadeb50610c41a5de14c70a049",
+    "checks": {
+        "document_count_matches": true,
+        "eligibility_accounting_matches": true,
+        "index_count_matches": true,
+        "match_count_matches": true,
+        "match_split_accounting_matches": true,
+        "original_corpus_unchanged": true
+    },
+    "all_checks_passed": true,
+    "limitations": [
+        "Detection is lexical, not semantic.",
+        "Short documents are not compared.",
+        "Programming punctuation is ignored.",
+        "Transliteration equivalents may be missed.",
+        "Thresholds require accuracy calibration.",
+        "Match counts represent pairs, not unique documents.",
+        "No documents are removed.",
+        "Interrupted runs require a new run name."
+    ]
+}
